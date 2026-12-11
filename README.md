@@ -1,6 +1,6 @@
 [![Published on Vaadin Directory](https://img.shields.io/badge/Vaadin%20Directory-published-00b4f0.svg)](https://vaadin.com/directory/component/rss-items)
 [![Stars on vaadin.com/directory](https://img.shields.io/vaadin-directory/star/rss-items.svg)](https://vaadin.com/directory/component/rss-items)
-[![Build Status](https://jenkins.flowingcode.com/job/RssItems-14-addon/badge/icon)](https://jenkins.flowingcode.com/job/RssItems-14-addon)
+[![Build Status](https://github.com/FlowingCode/RssItemsAddon/actions/workflows/maven.yml/badge.svg)](https://github.com/FlowingCode/RssItemsAddon/actions/workflows/maven.yml)
 [![Vaadin Directory](https://img.shields.io/vaadin-directory/v/rss-items)](https://vaadin.com/directory/component/rss-items)
 [![Javadoc](https://img.shields.io/badge/javadoc-00b4f0)](https://javadoc.flowingcode.com/artifact/com.flowingcode.addons/rss-items)
 
@@ -47,7 +47,7 @@ Add the following dependencies in your pom.xml file:
 </repository>
 ```
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/RssItemsAddon/packages) (`https://maven.pkg.github.com/FlowingCode/RssItemsAddon`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
